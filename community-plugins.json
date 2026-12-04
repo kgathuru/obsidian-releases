@@ -78223,5 +78223,12 @@
     "author": "Top Tier Content",
     "description": "Show top-level folders as named group banners in the file explorer, with optional drag-and-drop ordering. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "top-tier-content/file-explorer-groups"
+  },
+  {
+    "id": "pomo-tasks",
+    "name": "Pomo Tasks",
+    "author": "Kenneth Smith Gathuru",
+    "description": "Pomodoro countdown timer panel for vault tasks with a macOS menu bar indicator.",
+    "repo": "kgathuru/pomo-tasks"
   }
 ]
